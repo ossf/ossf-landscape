@@ -124,6 +124,41 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/morgan-stanley
           - item:
+            name: Nokia Solutions and Networks Oy
+            homepage_url: https://nsn.com/
+            logo: nokia_solutions_and_networks_oy.svg
+            description: |-
+              Nokia Networks
+              Main article: Nokia Networks
+              Nokia Networks (previously known as Nokia Siemens Networks (NSN) and Nokia Solutions and Networks (NSN) is a multinational data networking and telecommunications equipment company headquartered in Espoo, Finland. It is the world's fourth-largest telecoms equipment manufacturer measured by 2011 revenues (after Ericsson, Huawei and Alcatel-Lucent).[183] It has operations in around 150 countries.
+
+              The NSN brand identity was launched at the 3GSM World Congress in Barcelona in February 2007 as a joint venture between Nokia (50.1%) and Siemens (49.9%), but is now a wholly owned subsidiary of Nokia.[185] It provides wireless and fixed network infrastructure, communications and networks service platforms, as well as professional services to operators and service providers.[186] It focuses on GSM, EDGE, 3G/W-CDMA, LTE and WiMAX radio access networks; core networks with increasing IP and multiaccess capabilities and services.
+
+              In July 2013, Nokia bought back all shares in Nokia Siemens Networks for a sum of US$2.21 billion and renamed it to Nokia Networks.
+
+              Former Member
+
+              Address
+
+              Nokia Siemens Networks
+
+              PO Box 1
+
+              FI-02022 Nokia Siemens Networks
+
+              Visiting address:
+
+              Karaportti 3
+
+              02610 Espoo, Finland
+
+              Telephone     +358 71 400 4000 (Finland)
+
+              Telephone     +49 89 5159 01 (Germany)
+            twitter: https://twitter.com/nokia
+            extra:
+              linkedin_url: https://www.linkedin.com/company/nokia-simence-limited
+          - item:
             name: Red Hat LLC
             homepage_url: https://redhat.com/
             logo: red_hat_llc.svg
