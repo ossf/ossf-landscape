@@ -15,29 +15,6 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/amazon
           - item:
-            name: Apple Inc.
-            homepage_url: https://apple.com/
-            logo: apple_inc.svg
-            description: |-
-              Founded in 1976, Apple ignited the personal computer revolution in the 1970s with the Apple II and reinvented the personal computer in the 1980s with the Macintosh. Today, Apple continues to lead the industry in innovation with its award-winning computers, OS X operating system and iLife and professional applications. Apple is also spearheading the digital media revolution with its iPod portable music and video players, iTunes online store, and the mobile phone market with its revolutionary iPhone. Apple headquarters are located in Cupertino, California.
-
-              --- Merged Data:
-
-              Apple is a multinational technology corporation that designs, manufactures, and markets a wide range of consumer electronics, personal computers, and software, including popular products like the iPhone, iPad, Mac, and Apple Watch, while also providing...
-            crunchbase: https://www.crunchbase.com/organization/apple
-            twitter: https://twitter.com/Apple
-            extra:
-              linkedin_url: https://www.linkedin.com/company/apple
-          - item:
-            name: Capital One Services LLC
-            homepage_url: https://capitalone.com/
-            logo: capital_one_services_llc.svg
-            description: Capital One is a financial services company that provides banking, credit card, auto loan, savings, and commercial banking services.
-            crunchbase: https://www.crunchbase.com/organization/capital-one
-            twitter: https://twitter.com/CapitalOne
-            extra:
-              linkedin_url: https://www.linkedin.com/company/capital-one
-          - item:
             name: Datadog, Inc
             homepage_url: https://datadoghq.com/
             logo: datadog_inc.svg
@@ -105,6 +82,15 @@ landscape:
             twitter: https://twitter.com/IBM
             extra:
               linkedin_url: https://www.linkedin.com/company/ibm
+          - item:
+            name: Leidos, Inc.
+            homepage_url: https://leidos.com/
+            logo: leidos_inc.svg
+            description: Leidos is a global science and technology solutions leader working to solve the world's toughest challenges in the defense, intelligence, homeland security, civil, and health markets. The company's 33,000 employees support vital missions for government and commercial customers. Leidos is headquartered in Reston, Virginia.
+            crunchbase: https://www.crunchbase.com/organization/leidos-holdings
+            twitter: https://twitter.com/LeidosInc
+            extra:
+              linkedin_url: https://www.linkedin.com/company/leidos
           - item:
             name: Microsoft Corporation
             homepage_url: https://microsoft.com/
@@ -220,14 +206,6 @@ landscape:
             twitter: https://twitter.com/ActiveState
             extra:
               linkedin_url: https://www.linkedin.com/company/activestate
-          - item:
-            name: Ada Logics
-            homepage_url: https://adalogics.com/
-            logo: ada_logics.svg
-            description: ADA Logics specializes in advanced software security by providing vulnerability analysis, software auditing, and security automation services, enabling organizations to develop complex systems with a strong emphasis on safety and security through a com...
-            crunchbase: https://www.crunchbase.com/organization/ada-logics
-            extra:
-              linkedin_url: https://www.linkedin.com/company/ada-logics
           - item:
             name: Aikido Security
             homepage_url: https://aikido.dev/
@@ -354,7 +332,7 @@ landscape:
             name: Balena Ltd.
             homepage_url: https://balena.io/
             logo: balena_ltd.svg
-            description: Our goal is to empower you to write great applications for devices - both in the virtual realm and those that cross over into the physical world - without having to worry about the friction involved in getting your hardware working and keeping your application up to date.
+            description: Our goal is to empower you to write great applications for devices - both in the virtual realm and those that cross over into the physical world - without having to worry about the friction involved in getting your hardware working and keeping your application up to date
             crunchbase: https://www.crunchbase.com/organization/resin-io
             twitter: https://twitter.com/balena_io
             extra:
@@ -399,15 +377,6 @@ landscape:
             twitter: https://twitter.com/boostsecurityio
             extra:
               linkedin_url: https://www.linkedin.com/company/boostsecurity-io
-          - item:
-            name: Buildkite Pty Ltd
-            homepage_url: https://buildkite.com/
-            logo: buildkite_pty_ltd.svg
-            description: Buildkite is a platform for running fast, secure, and scalable continuous integration pipelines on your own infrastructure.
-            crunchbase: https://www.crunchbase.com/organization/buildkite
-            twitter: https://twitter.com/buildkite
-            extra:
-              linkedin_url: https://www.linkedin.com/company/buildkite
           - item:
             name: Canonical Group Limited
             homepage_url: https://canonical.com/
@@ -566,15 +535,6 @@ landscape:
             description: Emphere automates cloud security remediation by generating infrastructure as code fixes for vulnerabilities in AWS, Azure, and GCP, significantly reducing mean time to recovery from weeks to minutes while ensuring secure deployment back to the cloud
             crunchbase: https://www.crunchbase.com/organization/emphere
           - item:
-            name: FOSSA
-            homepage_url: https://fossa.io/
-            logo: fossa.svg
-            description: FOSSA, Inc. is a software developer company. It provides open source compliance solutions for real-time defense against license violations. It was Founded in 2013 and is based in San Francisco, California.
-            crunchbase: https://www.crunchbase.com/organization/fossa-2
-            twitter: https://twitter.com/getfossa
-            extra:
-              linkedin_url: https://www.linkedin.com/company/fossa
-          - item:
             name: Fujitsu Limited
             homepage_url: https://fujitsu.com/
             logo: fujitsu_limited.svg
@@ -594,15 +554,6 @@ landscape:
             crunchbase: https://www.crunchbase.com/organization/futurewei-technologies
             extra:
               linkedin_url: https://www.linkedin.com/company/futureweitechnologiesinc
-          - item:
-            name: Goldman Sachs & Co. LLC
-            homepage_url: https://goldmansachs.com/
-            logo: goldman_sachs_co_llc.svg
-            description: Founded in 1869, Goldman Sachs is a global investment banking, securities, and investment management firm that provides client-based services that include corporations, financial institutions, governments and high net worth individuals. Goldman Sachs is headquartered in New York.
-            crunchbase: https://www.crunchbase.com/organization/goldman-sachs
-            twitter: https://twitter.com/GSCareers
-            extra:
-              linkedin_url: https://www.linkedin.com/company/goldman-sachs
           - item:
             name: G-Research
             homepage_url: https://gresearch.co.uk/
@@ -723,20 +674,6 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/legitsecurity
           - item:
-            name: Lockheed Martin
-            homepage_url: https://lmco.com/
-            logo: lockheed_martin.svg
-            description: |-
-              Founded in 1995, Lockheed Martin is a global aerospace, security, defense, and advanced technology company. The company's customers come from domestic and international defense and civil markets, with its principal customers being agencies of the US government.
-
-              --- Merged Data:
-
-              Lockheed Martin Corporation
-            crunchbase: https://www.crunchbase.com/organization/lockheed-martin
-            twitter: https://twitter.com/LockheedMartin
-            extra:
-              linkedin_url: https://www.linkedin.com/company/lockheed-martin
-          - item:
             name: Minimus
             homepage_url: https://minimus.io/
             logo: minimus.svg
@@ -831,15 +768,6 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/shopify
           - item:
-            name: Snyk Limited
-            homepage_url: https://snyk.io/
-            logo: snyk_limited.svg
-            description: Snyk helps you use open source and stay secure. Continuously find and fix vulnerabilities for npm, Maven, NuGet, RubyGems, PyPI and much more.
-            crunchbase: https://www.crunchbase.com/organization/snyk
-            twitter: https://twitter.com/snyksec
-            extra:
-              linkedin_url: https://www.linkedin.com/company/snyk
-          - item:
             name: Socket
             homepage_url: https://socket.dev/
             logo: socket.svg
@@ -847,15 +775,6 @@ landscape:
             twitter: https://twitter.com/SocketSecurity
             extra:
               linkedin_url: https://www.linkedin.com/company/socketinc
-          - item:
-            name: Sparkfabrik srl
-            homepage_url: https://sparkfabrik.com/
-            logo: sparkfabrik_srl.svg
-            description: SparkFabrik - I maggiori esperti Drupal certificati in Italia. Drupal Milano, Consulenza Drupal, Acquia partner, Scrum Master certificati, Esperti Drupal in Italia, Sviluppatori web Milano, Applicazioni web Milano, Sviluppo agile, Pratiche devops, Svil...
-            crunchbase: https://www.crunchbase.com/organization/sparkfabrik
-            twitter: https://twitter.com/SparkFabrik
-            extra:
-              linkedin_url: https://www.linkedin.com/company/sparkfabrik
           - item:
             name: Spectro Cloud, Inc.
             homepage_url: https://spectrocloud.com/
